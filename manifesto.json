@@ -1,0 +1,229 @@
+{
+  "versao_do_manifesto": 1,
+  "clientes": [
+    {
+      "programa": "mariadb",
+      "versao": "10.11.19",
+      "arquitetura": "x64",
+      "sistema": "windows",
+      "arquivo": "mariadb-10.11.19-windows-x64.zip",
+      "url": "https://github.com/Shark-TI/kronus-dump/releases/download/v1/mariadb-10.11.19-windows-x64.zip",
+      "sha256": "b564611067bb9d2371a148e0b5ef09e6d887962600ea3e2762d0b0393b849b7e",
+      "tamanho_bytes": 9413995,
+      "executaveis": {
+        "dump": "bin/mariadb-dump.exe",
+        "cliente": "bin/mariadb.exe"
+      }
+    },
+    {
+      "programa": "mariadb",
+      "versao": "11.0.6",
+      "arquitetura": "x64",
+      "sistema": "windows",
+      "arquivo": "mariadb-11.0.6-windows-x64.zip",
+      "url": "https://github.com/Shark-TI/kronus-dump/releases/download/v1/mariadb-11.0.6-windows-x64.zip",
+      "sha256": "f531fb46ea4e790ad20aaf369e57c65925358bf2948882f10c9def5173337cf8",
+      "tamanho_bytes": 8816933,
+      "executaveis": {
+        "dump": "bin/mariadb-dump.exe",
+        "cliente": "bin/mariadb.exe"
+      }
+    },
+    {
+      "programa": "mariadb",
+      "versao": "11.8.9",
+      "arquitetura": "x64",
+      "sistema": "windows",
+      "arquivo": "mariadb-11.8.9-windows-x64.zip",
+      "url": "https://github.com/Shark-TI/kronus-dump/releases/download/v1/mariadb-11.8.9-windows-x64.zip",
+      "sha256": "4fcb02f3346f457417dacf003c2cdae5cd81d47f5446751f24f659508b692193",
+      "tamanho_bytes": 10070580,
+      "executaveis": {
+        "dump": "bin/mariadb-dump.exe",
+        "cliente": "bin/mariadb.exe"
+      }
+    },
+    {
+      "programa": "mariadb",
+      "versao": "12.3.3",
+      "arquitetura": "x64",
+      "sistema": "windows",
+      "arquivo": "mariadb-12.3.3-windows-x64.zip",
+      "url": "https://github.com/Shark-TI/kronus-dump/releases/download/v1/mariadb-12.3.3-windows-x64.zip",
+      "sha256": "afb903ccfe53eca07dfc110ab833bed3027d0a1d2008d4aaf292916be1d87af6",
+      "tamanho_bytes": 10379845,
+      "executaveis": {
+        "dump": "bin/mariadb-dump.exe",
+        "cliente": "bin/mariadb.exe"
+      }
+    },
+    {
+      "programa": "mysql",
+      "versao": "5.7.44",
+      "arquitetura": "x64",
+      "sistema": "windows",
+      "arquivo": "mysql-5.7.44-windows-x64.zip",
+      "url": "https://github.com/Shark-TI/kronus-dump/releases/download/v1/mysql-5.7.44-windows-x64.zip",
+      "sha256": "56d3d13112d88817d0faf96920856c7cccb0f40f403567ac7cea4e1cb174e225",
+      "tamanho_bytes": 6911527,
+      "executaveis": {
+        "dump": "bin/mysqldump.exe",
+        "cliente": "bin/mysql.exe"
+      }
+    },
+    {
+      "programa": "mysql",
+      "versao": "8.4.10",
+      "arquitetura": "x64",
+      "sistema": "windows",
+      "arquivo": "mysql-8.4.10-windows-x64.zip",
+      "url": "https://github.com/Shark-TI/kronus-dump/releases/download/v1/mysql-8.4.10-windows-x64.zip",
+      "sha256": "80193c836daff12ab5b8bc84a9d7ac2c49d9187a36cd251089aef5c113eb6110",
+      "tamanho_bytes": 13307771,
+      "executaveis": {
+        "dump": "bin/mysqldump.exe",
+        "cliente": "bin/mysql.exe"
+      }
+    },
+    {
+      "programa": "mysql",
+      "versao": "9.7.1",
+      "arquitetura": "x64",
+      "sistema": "windows",
+      "arquivo": "mysql-9.7.1-windows-x64.zip",
+      "url": "https://github.com/Shark-TI/kronus-dump/releases/download/v1/mysql-9.7.1-windows-x64.zip",
+      "sha256": "b38f94f42b5316ab10c4d1bb6bd3a671e5db6b7092568e7044d6998de46e6a1a",
+      "tamanho_bytes": 13663415,
+      "executaveis": {
+        "dump": "bin/mysqldump.exe",
+        "cliente": "bin/mysql.exe"
+      }
+    },
+    {
+      "programa": "mysql",
+      "versao": "26.7.0",
+      "arquitetura": "x64",
+      "sistema": "windows",
+      "arquivo": "mysql-26.7.0-windows-x64.zip",
+      "url": "https://github.com/Shark-TI/kronus-dump/releases/download/v1/mysql-26.7.0-windows-x64.zip",
+      "sha256": "019ee8a75ec7540756a2ce19e35edd57887bf915f8b1b6dcbfb2c78090fdce38",
+      "tamanho_bytes": 13674315,
+      "executaveis": {
+        "dump": "bin/mysqldump.exe",
+        "cliente": "bin/mysql.exe"
+      }
+    },
+    {
+      "programa": "postgresql",
+      "versao": "10.23",
+      "arquitetura": "x64",
+      "sistema": "windows",
+      "arquivo": "postgresql-10.23-windows-x64.zip",
+      "url": "https://github.com/Shark-TI/kronus-dump/releases/download/v1/postgresql-10.23-windows-x64.zip",
+      "sha256": "4b77f48b18fd0242d0b5eb84d970f288d202132c2296048d2629e7e97fb6583e",
+      "tamanho_bytes": 16940543,
+      "executaveis": {
+        "dump": "bin/pg_dump.exe",
+        "cliente": "bin/psql.exe"
+      }
+    },
+    {
+      "programa": "postgresql",
+      "versao": "11.21",
+      "arquitetura": "x64",
+      "sistema": "windows",
+      "arquivo": "postgresql-11.21-windows-x64.zip",
+      "url": "https://github.com/Shark-TI/kronus-dump/releases/download/v1/postgresql-11.21-windows-x64.zip",
+      "sha256": "15c995167b44734bfc39c3bc8e6fc609f380e9303edf1cebd416ca10a0507d50",
+      "tamanho_bytes": 19594694,
+      "executaveis": {
+        "dump": "bin/pg_dump.exe",
+        "cliente": "bin/psql.exe"
+      }
+    },
+    {
+      "programa": "postgresql",
+      "versao": "13.23",
+      "arquitetura": "x64",
+      "sistema": "windows",
+      "arquivo": "postgresql-13.23-windows-x64.zip",
+      "url": "https://github.com/Shark-TI/kronus-dump/releases/download/v1/postgresql-13.23-windows-x64.zip",
+      "sha256": "604c02dc1c3506f6678ce71eddd25a4c44738ae0a0baaeddb58f1bc35f4bf7dc",
+      "tamanho_bytes": 22271146,
+      "executaveis": {
+        "dump": "bin/pg_dump.exe",
+        "cliente": "bin/psql.exe"
+      }
+    },
+    {
+      "programa": "postgresql",
+      "versao": "14.24",
+      "arquitetura": "x64",
+      "sistema": "windows",
+      "arquivo": "postgresql-14.24-windows-x64.zip",
+      "url": "https://github.com/Shark-TI/kronus-dump/releases/download/v1/postgresql-14.24-windows-x64.zip",
+      "sha256": "78120c9940437fa6ae5f4b9b40d2c4f935f2353aa158707bbe4a8dc8867bb029",
+      "tamanho_bytes": 22395288,
+      "executaveis": {
+        "dump": "bin/pg_dump.exe",
+        "cliente": "bin/psql.exe"
+      }
+    },
+    {
+      "programa": "postgresql",
+      "versao": "15.19",
+      "arquitetura": "x64",
+      "sistema": "windows",
+      "arquivo": "postgresql-15.19-windows-x64.zip",
+      "url": "https://github.com/Shark-TI/kronus-dump/releases/download/v1/postgresql-15.19-windows-x64.zip",
+      "sha256": "57e1be88a78a90f403ccb2d044eaf0c58cd17bedaacccaaec8f27ea11e0e6ac6",
+      "tamanho_bytes": 23784173,
+      "executaveis": {
+        "dump": "bin/pg_dump.exe",
+        "cliente": "bin/psql.exe"
+      }
+    },
+    {
+      "programa": "postgresql",
+      "versao": "16.15",
+      "arquitetura": "x64",
+      "sistema": "windows",
+      "arquivo": "postgresql-16.15-windows-x64.zip",
+      "url": "https://github.com/Shark-TI/kronus-dump/releases/download/v1/postgresql-16.15-windows-x64.zip",
+      "sha256": "fe9b99b9ebaed61142c278874139bee7c70c5dac902178038b57bf14e20db5e6",
+      "tamanho_bytes": 23801878,
+      "executaveis": {
+        "dump": "bin/pg_dump.exe",
+        "cliente": "bin/psql.exe"
+      }
+    },
+    {
+      "programa": "postgresql",
+      "versao": "17.11",
+      "arquitetura": "x64",
+      "sistema": "windows",
+      "arquivo": "postgresql-17.11-windows-x64.zip",
+      "url": "https://github.com/Shark-TI/kronus-dump/releases/download/v1/postgresql-17.11-windows-x64.zip",
+      "sha256": "04fe5d90b1db21e78618905057c1f7221ae045646c53b361e783614fbfb2d54f",
+      "tamanho_bytes": 23886659,
+      "executaveis": {
+        "dump": "bin/pg_dump.exe",
+        "cliente": "bin/psql.exe"
+      }
+    },
+    {
+      "programa": "postgresql",
+      "versao": "18.6",
+      "arquitetura": "x64",
+      "sistema": "windows",
+      "arquivo": "postgresql-18.6-windows-x64.zip",
+      "url": "https://github.com/Shark-TI/kronus-dump/releases/download/v1/postgresql-18.6-windows-x64.zip",
+      "sha256": "b79854d34a4d272c13658212a154c6132fc30a137833bb0e6293f8263020763d",
+      "tamanho_bytes": 25677186,
+      "executaveis": {
+        "dump": "bin/pg_dump.exe",
+        "cliente": "bin/psql.exe"
+      }
+    }
+  ]
+}
